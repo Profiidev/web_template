@@ -1,6 +1,6 @@
 [template]
-ignore = ["checks.yml"]
 exclude = [
+  ".github/workflows/checks.yml",
   "favicon.png",
   "auto-merge.yml",
   "release.yml",
