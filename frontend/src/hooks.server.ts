@@ -30,7 +30,11 @@ export const handleFetch: HandleFetch = async ({ event, request, fetch }) => {
   });
 };
 
+// Only what the API client reads. Everything else, e.g. `set-cookie`, would end up readable in the HTML.
+const SERIALIZED_HEADERS = new Set(['content-type', 'content-length']);
+
 export const handle: Handle = async ({ event, resolve }) =>
   resolve(event, {
-    filterSerializedResponseHeaders: () => true
+    filterSerializedResponseHeaders: (name) =>
+      SERIALIZED_HEADERS.has(name.toLowerCase())
   });
