@@ -22,7 +22,7 @@ tokio = { version = "1.54.1", features = ["signal"] }
 http = "1.5.0"
 dotenvy = "0.15.7"
 serde = { version = "1.0.229", features = ["derive"] }
-figment = { version = "0.10.19", features = ["env"] }
+figment = { version = "0.11.0", features = ["env"] }
 hyper-util = { version = "0.1.21", features = ["client-legacy"] }
 aide = { version = "0.16.0-alpha.4", features = [
   "axum",
@@ -45,8 +45,8 @@ path = "src/main.rs"
 test = ["centaurus/test"]
 
 [dev-dependencies]
-tokio = { version = "=1.54.1", features = ["macros", "rt-multi-thread"] }
+tokio = { version = "=1.55.1", features = ["macros", "rt-multi-thread"] }
 tower = { version = "=0.5.3", features = ["util"] }
-reqwest = { version = "=0.13.5", features = ["form", "json"] }
-serde_json = "=1.0.157"
-testcontainers-modules = { version = "=0.15.0", features = ["postgres"] }
+reqwest = { version = "=0.13.6", features = ["form", "json"] }
+serde_json = "=1.0.158"
+testcontainers-modules = { version = "=0.16.0", features = ["postgres"] }
