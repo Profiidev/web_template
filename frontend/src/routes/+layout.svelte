@@ -31,13 +31,17 @@
           variant="outline"
           size="sm"
           class="cursor-pointer"
-          onclick={() => (updateDismissed = true)}>Later</Button
+          onclick={() => (updateDismissed = true)}
         >
+          Later
+        </Button>
         <Button
           size="sm"
           class="cursor-pointer"
-          onclick={() => location.reload()}>Reload</Button
+          onclick={() => location.reload()}
         >
+          Reload
+        </Button>
       </div>
     </Alert.Description>
   </Alert.Root>

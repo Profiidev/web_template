@@ -3,10 +3,10 @@
     "frontend"
   ],
   "devDependencies": {
-    "@sveltejs/kit": "3.4.1",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
-    "oxlint-tsgolint": "7.0.2008",
+    "@sveltejs/kit": "3.7.0",
+    "oxfmt": "0.85.0",
+    "oxlint": "1.100.0",
+    "oxlint-tsgolint": "7.1.2000",
     "prettier-plugin-svelte": "4.2.0",
     "prettier-plugin-tailwindcss": "0.8.1"
   },

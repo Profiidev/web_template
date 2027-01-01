@@ -32,8 +32,10 @@
     <Button
       variant="outline"
       class="cursor-pointer"
-      onclick={() => history.back()}>Go back</Button
+      onclick={() => history.back()}
     >
+      Go back
+    </Button>
     <Button href="/">Go home</Button>
   </div>
 </div>
